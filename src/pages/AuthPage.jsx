@@ -10,6 +10,7 @@ import {
   Lock,
   User as UserIcon,
 } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
@@ -70,7 +71,7 @@ const AuthPage = () => {
         <div className="equip_Auth__brand">
           <div className="equip_Auth__logoWrap">
             <img
-              src="/src/assets/logo.png"
+              src={logo}
               alt="PASS Logo"
               className="equip_Auth__logo"
             />
